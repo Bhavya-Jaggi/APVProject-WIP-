@@ -1,0 +1,120 @@
+<app-form-header></app-form-header>
+
+<section>
+    <h2>Qualifications:</h2>
+    <table border="1">
+        <thead>  <!-- mind the <thead> and <tbody> because it caused angular hydration err  -->
+            <tr>
+                <th>Year</th>
+                <th>Examination</th>
+                <th>Board/University</th>
+                <th>Main Subjects/Branch</th>
+                <th>%Marks/Division</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><input type="text" placeholder=""></td>
+                <td><input type="text" placeholder=""></td>
+                <td><input type="text" placeholder=""></td>
+                <td><input type="text" placeholder=""></td>
+                <td><input type="text" placeholder=""></td>
+            </tr>
+            <tr>
+                <td><input type="text" placeholder=""></td>
+                <td><input type="text" placeholder=""></td>
+                <td><input type="text" placeholder=""></td>
+                <td><input type="text" placeholder=""></td>
+                <td><input type="text" placeholder=""></td>
+            </tr>
+            <tr>
+                <td><input type="text" placeholder=""></td>
+                <td><input type="text" placeholder=""></td>
+                <td><input type="text" placeholder=""></td>
+                <td><input type="text" placeholder=""></td>
+                <td><input type="text" placeholder=""></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2 style="margin-left: 10vw;">Please give two References:</h2>
+    <form [formGroup]="studentRefrences" (ngSubmit)="qualificationsSubmit()">
+
+        <div class="ref">            
+            <div class="eachRef" formGroupName="reference1"> <!--Use the reference1 as a wrapper dont bother each input field with it , it causes error-->
+                <div class="pair">
+                    <span>1.<label>Name</label></span>
+                    <span>:</span>
+                    <span><input type="text" formControlName="name" /></span>
+                </div>
+                <div class="pair">
+                    <span><label>Address</label></span>
+                    <span>:</span>
+                    <span><input type="text" formControlName="address" /></span>
+                </div>
+                <div class="pair">
+                    <span><label>Mob. No.</label></span>
+                    <span>:</span>
+                    <span><input type="text" formControlName="mobile" /></span>
+                </div>
+            </div>
+
+            
+            <div class="eachRef" formGroupName="reference2"> <!--Use the reference1 as a wrapper dont bother each input field with it , it causes error-->
+                <div class="pair">
+                    <span>2.<label>Name</label></span>
+                    <span>:</span>
+                    <span><input type="text" formControlName="name" /></span>
+                </div>
+                <div class="pair">
+                    <span><label>Address</label></span>
+                    <span>:</span>
+                    <span><input type="text" formControlName="address" /></span>
+                </div>
+                <div class="pair">
+                    <span><label>Mob. No.</label></span>
+                    <span>:</span>
+                    <span><input type="text" formControlName="mobile" /></span>
+                </div>
+            </div>
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <aside style="margin-left: 67vw; margin-top: 18vh; font-weight: bold; font-size: large;">
+        Signature of Trainee
+    </aside>
+
+    <div class="footer">
+        <p>
+            Please furnish self-attested copies of the following documents also before your training can begin.
+        </p>
+        <ol>
+            <li>Training Request letter from College / Institution</li>
+            <li>Self attested copies of the CV, High School, Intermediate, Aadhaar & PAN</li>
+            <li>One self attested photograph of yourself</li>
+        </ol>
+
+        <div class="radioBtns">
+            <label style="font-weight: bold; font-size: 1.2em;">Submitted:</label>
+            <span>
+                <input type="radio" id="yes" name="isSubmitted" value="yes">
+                <label for="yes" style="font-weight: bold;">Yes</label>
+            </span>
+            <span>
+                <input type="radio" id="no" name="isSubmitted" value="no">
+                <label for="no" style="font-weight: bold;">No</label>
+            </span>
+        </div>
+
+        <div style="margin-top: 17vh;">
+            <p>
+                <b>Signature</b><br>
+                Training Incharge
+            </p>
+        </div>
+    </div>
+
+    <a routerLink="/office-page">Next</a>
+</section>

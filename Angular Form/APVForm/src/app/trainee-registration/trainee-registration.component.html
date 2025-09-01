@@ -1,0 +1,106 @@
+<app-form-header></app-form-header>
+
+<section>
+    <h2 style="margin-top: 15px;">Personal Profile Format of Trainees</h2>
+
+    <form action="noAction.php" method="post" [formGroup]="traineeRegistrationForm" (ngSubmit)="submitForm()">
+        <div>
+            <label for="fullName">Full Name</label>
+            <span>:</span>
+            <input type="text" placeholder="Enter full name" formControlName="full_name">
+        </div>
+
+        <div>
+            <label for="dateOfBirth">Date of Birth</label>
+            <span>:</span>
+            <input type="date" formControlName="dob">
+        </div>
+
+        <div>
+            <label for="fatherName">Father's Name</label>
+            <span>:</span>
+            <input type="text" placeholder="Enter father's name" formControlName="father_name">
+        </div>
+
+        <div>
+            <label for="residentialAddress">Residential Address</label>
+            <span>:</span>
+            <input type="text" placeholder="Enter Residential Address" formControlName="residential_address">
+        </div>
+
+        <div>
+            <label for="mobileNumber">Mobile Number</label>
+            <span>:</span>
+            <input type="number" placeholder="Contact number" formControlName="mobile_number">
+        </div>
+
+        <div>
+            <label for="permanentAddress">Permanent Address</label>
+            <span>:</span>
+            <input type="text" placeholder="Enter Permanent Address" formControlName="permanent_address">
+        </div>
+
+        <div>
+            <label for="aadharNumber">Aadhar Number</label>
+            <span>:</span>
+            <input type="number" placeholder="Aadhar Number" formControlName="aadhaar">
+        </div>
+
+        <button>Submit</button>
+
+    </form>
+</section>
+
+
+
+<br>
+<br>
+<br>
+<hr>
+
+<br>
+<br>
+
+
+<aside>
+
+    <h2>Present College / Institution Name, Course & Semester Details:</h2>
+    <br>
+    <br>
+    <table border="1">
+        <tr>
+            <th>College/Institution Name</th>
+            <th>Course</th>
+            <th>Semester</th>
+            <th>Year</th>
+        </tr>
+        <tr>
+            <td><input type="text" placeholder=""></td>
+            <td><input type="text" placeholder=""></td>
+            <td><input type="text" placeholder=""></td>
+            <td><input type="text" placeholder=""></td>
+        </tr>
+        <tr>
+            <td><input type="text" placeholder=""></td>
+            <td><input type="text" placeholder=""></td>
+            <td><input type="text" placeholder=""></td>
+            <td><input type="text" placeholder=""></td>
+        </tr>
+        <tr>
+            <td><input type="text" placeholder=""></td>
+            <td><input type="text" placeholder=""></td>
+            <td><input type="text" placeholder=""></td>
+            <td><input type="text" placeholder=""></td>
+        </tr>
+    </table>
+
+
+    <br>
+    <br>
+    <br>
+
+</aside>
+
+
+
+<a routerLink="/qualifications">Next</a>

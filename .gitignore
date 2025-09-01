@@ -1,0 +1,14 @@
+# Angular Frontend
+APVForm/node_modules/
+APVForm/dist/
+APVForm/.angular/
+
+# Node.js Backend (MVCForm)
+MVCForm/node_modules/
+MVCForm/dist/
+MVCForm/.env
+MVCForm/uploads/
+
+# General
+.DS_Store
+Thumbs.db
